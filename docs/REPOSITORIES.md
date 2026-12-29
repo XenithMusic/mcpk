@@ -45,4 +45,4 @@ system = "gradle"
 artifacts = "build/mods/*-fabric-*.jar"
 ```
 
-This is particularly useful for mods which do not possess a [mcpk.toml](docs/MCPK.md), but have special build requirements, in which case a repository maintainer may override the build instructions for a package.
+This is particularly useful for mods which do not possess a [mcpk.toml](MCPK.md), but have special build requirements, in which case a repository maintainer may override the build instructions for a package.

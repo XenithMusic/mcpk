@@ -9,4 +9,4 @@ url = "example.com"
 version = 1
 ```
 
-Each repository contains two keys; url, which points to the url which will serve a [repository](docs/REPOSITORIES.md), and version, which is always 1.
+Each repository contains two keys; url, which points to the url which will serve a [repository](REPOSITORIES.md), and version, which is always 1.
