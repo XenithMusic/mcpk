@@ -1,0 +1,5 @@
+[mcpk]
+# what url will yield the repository
+url="repo.mcpk.dev/"
+# the repository format version
+version = 1
